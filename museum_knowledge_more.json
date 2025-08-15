@@ -1,0 +1,212 @@
+{
+  "museum_basic_info": {
+    "opening_hours": {
+      "regular": {
+        "weekdays": "09:00-17:00",
+        "weekends": "09:00-18:00",
+        "last_admission": "闭馆前30分钟"
+      },
+      "closed_days": ["每周一", "春节初一"],
+      "holiday_adjustments": {
+        "national_day": "08:30-19:00",
+        "mid_autumn": "09:00-17:30"
+      }
+    },
+    "ticket_policy": {
+      "general": {
+        "adult": 50,
+        "student": 25,
+        "free": ["老年人(65+)", "残疾人", "军人"]
+      },
+      "reservation": {
+        "required": true,
+        "methods": ["官网", "微信公众号"],
+        "advance_days": 7
+      },
+      "membership": {
+        "annual_fee": 200,
+        "benefits": ["无限次参观", "专属导览", "商店折扣"]
+      }
+    },
+    "transportation": {
+      "subway": ["8号线美术馆站A口", "1号线天安门东站D口"],
+      "bus": {
+        "routes": ["103路", "111路", "特11路"],
+        "station_name": "美术馆站"
+      },
+      "parking": {
+        "location": "北门地下停车场",
+        "fee": "10元/小时",
+        "capacity": 200
+      }
+    }
+  },
+
+  "current_exhibitions": [
+    {
+      "title": "大唐风华特展",
+      "period": "2024-03-01至2024-08-31",
+      "location": "三楼南展厅",
+      "ticket": {
+        "included": false,
+        "price": 30
+      },
+      "highlight_artifacts": ["唐三彩骆驼载乐俑", "鎏金舞马衔杯纹银壶"],
+      "for_children": true,
+      "interactive_elements": ["数字唐代服饰体验", "AR诗歌创作"]
+    },
+    {
+      "title": "青铜时代",
+      "period": "2024-01-15至2024-12-31",
+      "location": "二楼中央展厅",
+      "ticket": {
+        "included": true,
+        "price": 0
+      }
+    }
+  ],
+
+  "permanent_collections": {
+    "treasures": [
+      {
+        "name": "清明上河图",
+        "location": "五楼国宝厅",
+        "era": "北宋",
+        "description": "中国十大传世名画之一，生动记录12世纪北宋都城东京的城市面貌..."
+      },
+      {
+        "name": "司母戊鼎",
+        "location": "二楼青铜厅",
+        "era": "商代",
+        "description": "现存最大最重的青铜礼器，反映商代青铜铸造技术巅峰..."
+      }
+    ],
+    "galleries": [
+      {
+        "name": "青铜器",
+        "location": "二楼东侧",
+        "highlights": ["四羊方尊", "大盂鼎"]
+      },
+      {
+        "name": "瓷器",
+        "location": "四楼",
+        "highlights": ["汝窑天青釉", "青花缠枝莲纹梅瓶"]
+      }
+    ]
+  },
+
+  "services": {
+    "audio_guide": {
+      "available": true,
+      "languages": ["中文", "英语", "日语"],
+      "rental_location": "一楼大厅服务台",
+      "fee": "20元/台"
+    },
+    "guided_tours": {
+      "schedule": [
+        {
+          "time": "10:30",
+          "language": "中文",
+          "meeting_point": "大堂咨询处"
+        },
+        {
+          "time": "14:00",
+          "language": "英语"
+        }
+      ]
+    },
+    "facilities": {
+      "cloakroom": {
+        "location": "地下一层",
+        "fee": "小件免费，大件10元"
+      },
+      "wheelchair": {
+        "available": true,
+        "deposit": 200
+      },
+      "wifi": {
+        "ssid": "Museum_Free_WiFi",
+        "password": "Visit1234"
+      },
+      "first_aid": {
+        "location": "一楼医务室",
+        "emergency_number": "内线8888"
+      }
+    },
+    "dining": [
+      {
+        "name": "文渊阁餐厅",
+        "floor": "地下一层",
+        "type": "中式快餐",
+        "avg_price": 45
+      }
+    ],
+    "shop": {
+      "location": "一楼东侧",
+      "online_store": "https://shop.museum.com",
+      "featured_products": ["文物盲盒", "数字藏品NFT", "文创文具"]
+    }
+  },
+
+  "education_activities": {
+    "family": [
+      {
+        "name": "周末亲子陶艺",
+        "schedule": "每周六14:00-16:00",
+        "registration": "官网提前3天预约"
+      }
+    ],
+    "lectures": [
+      {
+        "topic": "宋代美学研究",
+        "speaker": "故宫博物院研究员 张教授",
+        "date": "2024-06-15",
+        "reservation_required": true
+      }
+    ],
+    "school_programs": {
+      "guided_tour": {
+        "duration": "2小时",
+        "topics": ["青铜器", "古代科技", "丝绸之路"]
+      },
+      "application": {
+        "contact": "教育部 王老师",
+        "phone": "010-12345678"
+      }
+    }
+  },
+
+  "museum_history": {
+    "established": 1925,
+    "architecture_style": "仿古建筑",
+    "building_history": "原为明清皇家粮仓遗址，1959年改建为博物馆...",
+    "logo_meaning": "图案融合青铜器饕餮纹与馆藏玉龙造型，象征历史传承"
+  },
+
+  "fun_facts": [
+    {
+      "question": "最冷门珍贵文物",
+      "answer": "明代《坤舆万国全图》地球仪，全球仅存3件"
+    },
+    {
+      "question": "文物爱情故事",
+      "answer": "唐代银壶上的舞马衔杯图案，传说与唐玄宗和杨贵妃的爱情有关"
+    }
+  ],
+
+  "emergency_procedures": {
+    "medical": "联系最近工作人员或拨打内线8888",
+    "fire": "按红色应急按钮，沿绿色指示灯疏散至北广场"
+  },
+
+  "research_services": {
+    "archive_access": {
+      "procedure": "官网提交申请，需学术机构证明",
+      "contact": "research@museum.com"
+    },
+    "appraisal": {
+      "available": false,
+      "alternative": "推荐国家文物鉴定委员会"
+    }
+  }
+}

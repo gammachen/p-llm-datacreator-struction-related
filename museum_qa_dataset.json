@@ -1,0 +1,228 @@
+[
+  {
+    "entity": "清明上河图",
+    "entity_type": "文物",
+    "valid_qa": [
+      {
+        "question": "清明上河图描绘的是哪个时期的都城景象？",
+        "answer": "清明上河图描绘的是北宋都城东京的城市面貌和当时社会各阶层人民的生活状况。",
+        "question_type": "事实型",
+        "difficulty": "中等",
+        "knowledge_source": [
+          "年代",
+          "描绘地点"
+        ],
+        "source_entity": "清明上河图"
+      },
+      {
+        "question": "清明上河图在艺术上有何价值？",
+        "answer": "清明上河图作为中国十大传世名画之一，不仅展现了北宋都城东京的城市面貌和当时社会各阶层人民的生活状况，还对研究北宋城市生活、建筑、交通具有重要的史料价值。它融合了宋代风俗画的艺术风格，体现了高超的绘画技巧和深厚的文化内涵。",
+        "question_type": "解释型",
+        "difficulty": "中等",
+        "knowledge_source": [
+          "文化价值",
+          "艺术流派"
+        ],
+        "source_entity": "清明上河图"
+      },
+      {
+        "question": "清明上河图与故宫博物院有何关系？",
+        "answer": "清明上河图收藏于故宫博物院，这表明了它在文化遗产保护和研究中的重要地位。",
+        "question_type": "关联型",
+        "difficulty": "困难",
+        "knowledge_source": [
+          "收藏地"
+        ],
+        "source_entity": "清明上河图"
+      }
+    ]
+  },
+  {
+    "entity": "故宫博物院",
+    "entity_type": "博物馆",
+    "valid_qa": [
+      {
+        "question": "故宫博物院的建立时间是多久？",
+        "answer": "1925年。",
+        "question_type": "事实型",
+        "difficulty": "简单",
+        "knowledge_source": [
+          "建立时间"
+        ],
+        "source_entity": "故宫博物院"
+      },
+      {
+        "question": "清明上河图是哪个朝代的艺术作品？",
+        "answer": "清明上河图是中国宋代的艺术作品，由张择端创作。",
+        "question_type": "事实型",
+        "difficulty": "中等",
+        "knowledge_source": [
+          "特色藏品"
+        ],
+        "source_entity": "故宫博物院"
+      },
+      {
+        "question": "故宫博物院的年参观量是多少？",
+        "answer": "约1500万人次。",
+        "question_type": "事实型",
+        "difficulty": "简单",
+        "knowledge_source": [
+          "年参观量"
+        ],
+        "source_entity": "故宫博物院"
+      },
+      {
+        "question": "为什么故宫博物院是世界文化遗产的一部分？",
+        "answer": "因为故宫博物院代表了明清两代的皇宫建筑，展现了中国古代皇家文化的精髓和历史价值。这些独特的建筑、艺术品和文化传统对人类文明具有重要意义，因此被联合国教科文组织列为世界文化遗产。",
+        "question_type": "解释型",
+        "difficulty": "中等",
+        "knowledge_source": [
+          "世界文化遗产",
+          "明清皇宫"
+        ],
+        "source_entity": "故宫博物院"
+      }
+    ]
+  },
+  {
+    "entity": "唐代文物特展",
+    "entity_type": "展览",
+    "valid_qa": [
+      {
+        "question": "唐代文物特展的举办地点是哪里？",
+        "answer": "国家博物馆三楼展厅。",
+        "question_type": "事实型",
+        "difficulty": "简单",
+        "knowledge_source": [
+          "地点"
+        ],
+        "source_entity": "唐代文物特展"
+      },
+      {
+        "question": "本次展览的主题是什么？",
+        "answer": "盛世大唐：文化交流与艺术成就。",
+        "question_type": "事实型",
+        "difficulty": "中等",
+        "knowledge_source": [
+          "主题"
+        ],
+        "source_entity": "唐代文物特展"
+      },
+      {
+        "question": "唐代文物特展中有哪些特色展品？请列出至少两件。",
+        "answer": "唐三彩骆驼载乐俑和鎏金舞马衔杯纹银壶是本次展览的特色展品。",
+        "question_type": "事实型",
+        "difficulty": "中等",
+        "knowledge_source": [
+          "特色展品"
+        ],
+        "source_entity": "唐代文物特展"
+      },
+      {
+        "question": "唐代文物特展的时间跨度有多长？",
+        "answer": "该展览从2024年3月1日持续至2024年8月31日，为期6个月。",
+        "question_type": "事实型",
+        "difficulty": "简单",
+        "knowledge_source": [
+          "时间"
+        ],
+        "source_entity": "唐代文物特展"
+      },
+      {
+        "question": "唐代文物特展的举办方与展览主题之间有什么联系？",
+        "answer": "国家博物馆作为举办方，通过展示唐代的文化交流和艺术成就，体现了对历史文化的尊重和传承。这不仅展示了唐代丰富的文化遗产，还加深了公众对于中国古代文明的理解。",
+        "question_type": "解释型",
+        "difficulty": "困难",
+        "knowledge_source": [
+          "举办方",
+          "主题"
+        ],
+        "source_entity": "唐代文物特展"
+      }
+    ]
+  },
+  {
+    "entity": "国家博物馆",
+    "entity_type": "博物馆",
+    "valid_qa": [
+      {
+        "question": "国家博物馆的建立时间是哪一年？",
+        "answer": "国家博物馆成立于2003年。",
+        "question_type": "事实型",
+        "difficulty": "简单",
+        "knowledge_source": [
+          "建立时间"
+        ],
+        "source_entity": "国家博物馆"
+      },
+      {
+        "question": "国家博物馆的特色藏品有哪些？",
+        "answer": "国家博物馆的特色藏品包括四羊方尊、大克鼎和越王勾践剑。",
+        "question_type": "事实型",
+        "difficulty": "中等",
+        "knowledge_source": [
+          "特色藏品"
+        ],
+        "source_entity": "国家博物馆"
+      },
+      {
+        "question": "国家博物馆每年吸引多少游客参观？",
+        "answer": "国家博物馆每年的参观量约为800万人次。",
+        "question_type": "事实型",
+        "difficulty": "简单",
+        "knowledge_source": [
+          "年参观量"
+        ],
+        "source_entity": "国家博物馆"
+      },
+      {
+        "question": "国家博物馆与哪个博物馆有关系，具体是什么关系？",
+        "answer": "国家博物馆是中国历史博物馆的前身，位于北京。",
+        "question_type": "关联型",
+        "difficulty": "困难",
+        "knowledge_source": [
+          "关系信息"
+        ],
+        "source_entity": "国家博物馆"
+      }
+    ]
+  },
+  {
+    "entity": "兵马俑",
+    "entity_type": "文物",
+    "valid_qa": [
+      {
+        "question": "兵马俑是哪个朝代的陪葬品？",
+        "answer": "兵马俑是秦朝的陪葬品。",
+        "question_type": "事实型",
+        "difficulty": "简单",
+        "knowledge_source": [
+          "年代"
+        ],
+        "source_entity": "兵马俑"
+      },
+      {
+        "question": "为什么说兵马俑是世界八大奇迹之一？",
+        "answer": "兵马俑作为秦始皇陵的陪葬坑，展现了秦代军事、艺术和丧葬文化的高超水平。它不仅是研究秦代历史的重要实物资料，而且在规模、工艺和艺术价值上都达到了极高的水准，因此被国际社会誉为世界八大奇迹之一。",
+        "question_type": "解释型",
+        "difficulty": "中等",
+        "knowledge_source": [
+          "描述",
+          "文化价值"
+        ],
+        "source_entity": "兵马俑"
+      },
+      {
+        "question": "兵马俑的材质是什么？它们与秦始皇有什么关系？",
+        "answer": "兵马俑的材质是陶俑。这些陶俑作为秦始皇帝陵的陪葬品，象征着秦始皇对死后世界的统治和保护。",
+        "question_type": "关联型",
+        "difficulty": "困难",
+        "knowledge_source": [
+          "材质",
+          "关系"
+        ],
+        "source_entity": "兵马俑"
+      }
+    ]
+  }
+]
